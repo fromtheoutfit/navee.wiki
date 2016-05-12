@@ -129,7 +129,7 @@ The [depth](/fromtheoutfit/navee/wiki/Terminology#depth) at which to start your 
     'startDepth' : 2
 
 ## startWithAncestorOfActive
-Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) with the [root node](/fromtheoutfit/navee/wiki/Terminology#root-node) [ancestor](/fromtheoutfit/navee/wiki/Terminology#ancestor) of the [branch](/fromtheoutfit/navee/wiki/Terminology#branch) in which the [active node](/fromtheoutfit/navee/wiki/Terminology#active-node) exists.
+Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) with the [root node](/fromtheoutfit/navee/wiki/Terminology#root-node) of the [branch](/fromtheoutfit/navee/wiki/Terminology#branch) in which the [active node](/fromtheoutfit/navee/wiki/Terminology#active-node) exists.
 
 ### Example
     {% set navConfig = {
