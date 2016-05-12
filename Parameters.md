@@ -1,4 +1,4 @@
-<table>
+<table style="width: 100%">
     <thead>
         <th>Parameter</th>
         <th>Type</th>
@@ -6,9 +6,10 @@
     </thead>
     <tbody>
         <tr>
-            <td>[activeClass](#activeclass)</td>
+            <td><a href="#activeclass">activeClass</a></td>
             <td>string</td>
             <td>active</td>
+        </tr>
     </tbody>
 </table>
 
