@@ -36,6 +36,11 @@
             <td>null</td>
         </tr>
         <tr>
+            <td><a href="#ignoreincludeinnavigation">ignoreIncludeInNavigation</a></td>
+            <td>boolean</td>
+            <td>false</td>
+        </tr>
+        <tr>
             <td><a href="#maxdepth">maxDepth</a></td>
             <td>integer</td>
             <td>0</td>
@@ -47,6 +52,11 @@
         </tr>
         <tr>
             <td><a href="#startwithancestorofactive">startWithAncestorOfActive</a></td>
+            <td>boolean</td>
+            <td>false</td>
+        </tr>
+        <tr>
+            <td><a href="#startwithchildrenofactive">startWithChildrenOfActive</a></td>
             <td>boolean</td>
             <td>false</td>
         </tr>
@@ -87,6 +97,11 @@ When set to true, no nodes will be given an active class.
 An id which will be added to the outermost [wrapper](#wraptype) of your navigation.
 
     'id' : 'YOUR_ID'
+
+## ignoreIncludeInNavigation
+Each node has an optional "Include In Navigation" setting within the control panel. This parameter allows you to override the setting from within the node.
+
+    'ignoreIncludeInNavigation' : true
 
 ## maxDepth
 The maximum depth of a navigation from the root node.
@@ -130,6 +145,36 @@ Start your navigation with the root node ancestor of the branch in which the act
             - Item 1.1.3
         - Item 1.2
 
+## startWithChildrenOfActive
+Start your navigation with the children of the active node.
+
+### Example
+    {% set navConfig = {
+        'startWithChildrenOfActive' : true,
+    } %}
+    {{ craft.navee.nav('mainNavigation', navConfig) }}
+
+### Full Navigation
+    - Item 1
+        - Item 1.1 (ACTIVE NODE)
+            - Item 1.1.1
+            - Item 1.1.2
+                - Item 1.1.2.1
+                - Item 1.1.2.2
+            - Item 1.1.3
+        - Item 1.2
+    - Item 2
+        - Item 2.1
+        - Item 2.2
+
+### Result
+
+    - Item 1.1.1
+    - Item 1.1.2
+        - Item 1.1.2.1
+        - Item 1.1.2.2
+    - Item 1.1.3
+
 ## startXLevelsAboveActive
 Start your navigation x levels above the active node
 
@@ -143,7 +188,7 @@ Start your navigation x levels above the active node
     - Item 1
         - Item 1.1
             - Item 1.1.1
-            - Item 1.1.2 (**Active Node**)
+            - Item 1.1.2 (ACTIVE NODE)
                 - Item 1.1.2.1
                 - Item 1.1.2.2
             - Item 1.1.3
@@ -155,7 +200,7 @@ Start your navigation x levels above the active node
 #### Result
     - Item 1.1
         - Item 1.1.1
-        - Item 1.1.2 (**Active Node**)
+        - Item 1.1.2 (ACTIVE NODE)
             - Item 1.1.2.1
             - Item 1.1.2.2
         - Item 1.1.3
