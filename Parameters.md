@@ -1,32 +1,31 @@
-## Parameters
-### activeClass
-The class name you would like to associate with the active node.
-
 <table>
+    <thead>
+        <th>Parameter</th>
+        <th>Type</th>
+        <th>Default</th>
+    </thead>
     <tbody>
         <tr>
-            <th>Type</th>
-            <td>String</td>
-        </tr>
-        <tr>
-            <th>Default</th>
+            <td>[activeClass](#activeclass)</td>
+            <td>string</td>
             <td>active</td>
-        </tr>
     </tbody>
 </table>
 
+## activeClass
+The class name you would like to associate with the active node.
 
-### maxDepth
+## maxDepth
 The maximum depth of a navigation from the root node.
 
     maxDepth : 3
 
-### startDepth : integer
+## startDepth : integer
 The depth at which to start your navigation.
 
     startDepth : 2
 
-### startWithAncestorOfActive
+## startWithAncestorOfActive
 Start your navigation with the root node ancestor of the branch in which the active node exists.
 
 > **Type**: Boolean
@@ -34,13 +33,13 @@ Start your navigation with the root node ancestor of the branch in which the act
 
     startWithAncestorOfActive : true
 
-#### Example
+### Example : startWithAncestorOfActive
     {% set navConfig = {
         'startWithAncestorOfActive' : true,
     } %}
     {{ craft.navee.nav('mainNavigation', navConfig) }}
 
-##### Full Navigation
+### Full Navigation
 * Item 1
     * Item 1.1
         * Item 1.1.1
@@ -53,7 +52,7 @@ Start your navigation with the root node ancestor of the branch in which the act
     * Item 2.1
     * Item 2.2
 
-##### Result
+### Result
 * Item 1
     * Item 1.1
         * Item 1.1.1
@@ -63,7 +62,7 @@ Start your navigation with the root node ancestor of the branch in which the act
         * Item 1.1.3
     * Item 1.2
 
-### startXLevelsAboveActive
+## startXLevelsAboveActive
 Start your navigation x levels above the active node
 
 > **Type**: Integer
@@ -71,30 +70,30 @@ Start your navigation x levels above the active node
 
     startXLevelsAboveActive : true
 
-#### Example
+### Example
     {% set navConfig = {
         'startXLevelsAboveActive' : 1,
     } %}
     {{ craft.navee.nav('mainNavigation', navConfig) }}
 
-##### Full Navigation
-* Item 1
-    * Item 1.1
-        * Item 1.1.1
-        * Item 1.1.2 (**Active Node**)
-            * Item 1.1.2.1
-            * Item 1.1.2.2
-        * Item 1.1.3
-    * Item 1.2
-* Item 2
-    * Item 2.1
-    * Item 2.2
+#### Full Navigation
+    - Item 1
+        - Item 1.1
+            - Item 1.1.1
+            - Item 1.1.2 (**Active Node**)
+                - Item 1.1.2.1
+                - Item 1.1.2.2
+            - Item 1.1.3
+        - Item 1.2
+    - Item 2
+        - Item 2.1
+        - Item 2.2
 
-##### Result
-    * Item 1.1
-        * Item 1.1.1
-        * Item 1.1.2 (**Active Node**)
-            * Item 1.1.2.1
-            * Item 1.1.2.2
-        * Item 1.1.3
-    * Item 1.2
+#### Result
+    - Item 1.1
+        - Item 1.1.1
+        - Item 1.1.2 (**Active Node**)
+            - Item 1.1.2.1
+            - Item 1.1.2.2
+        - Item 1.1.3
+    - Item 1.2
