@@ -1,6 +1,6 @@
 <table style="width: 100%">
     <thead>
-        <th>Parameter</th>
+        <th>Name</th>
         <th>Type</th>
         <th>Default</th>
     </thead>
@@ -10,11 +10,35 @@
             <td>string</td>
             <td>active</td>
         </tr>
+        <tr>
+            <td><a href="#activeclassonancestors">activeClassOnAncestors</a></td>
+            <td>boolean</td>
+            <td>false</td>
+        </tr>
+        <tr>
+            <td><a href="#ancestoractiveclass">ancestorActiveClass</a></td>
+            <td>string</td>
+            <td>active</td>
+        </tr>
+        <tr>
+            <td><a href="#class">class</a></td>
+            <td>string</td>
+            <td>null</td>
+        </tr>
     </tbody>
 </table>
 
 ## activeClass
 The class name you would like to associate with the active node.
+
+## activeClassOnAncestors
+Determines if you'd like to include an active class on the ancestors of the active node.
+
+## ancestorActiveClass
+The class name you would like to associate with the ancestors of your active node. Requires [activeClassOnAncestors](#activeclassonancestors) to be true.
+
+## class
+A class name which will be added to the outermost [wrapper](#wraptype) of your navigation.
 
 ## maxDepth
 The maximum depth of a navigation from the root node.
