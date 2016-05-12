@@ -84,17 +84,17 @@
 </table>
 
 ## activeClass
-The class name you would like to associate with the active node.
+The class name you would like to associate with the [active node](/fromtheoutfit/navee/wiki/Terminology#active-node).
 
     'activeClass' : 'YOUR_ACTIVE_CLASS'
 
 ## activeClassOnAncestors
-Determines if you'd like to include an active class on the ancestors of the active node.
+Determines if you'd like to include an active class on the [ancestors](/fromtheoutfit/navee/wiki/Terminology#ancestors) of the [active node](/fromtheoutfit/navee/wiki/Terminology#active-node).
 
     'activeClassOnAncestors' : true
 
 ## ancestorActiveClass
-The class name you would like to associate with the ancestors of your active node. Requires [activeClassOnAncestors](#activeclassonancestors) to be true.
+The class name you would like to associate with the [ancestors](/fromtheoutfit/navee/wiki/Terminology#ancestors) of your [active node](/fromtheoutfit/navee/wiki/Terminology#active-node). Requires [activeClassOnAncestors](#activeclassonancestors) to be true.
 
     'ancestorActiveClass' : 'YOUR_ANCESTOR_ACTIVE_CLASS_NAME'
 
