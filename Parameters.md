@@ -99,37 +99,37 @@ The class name you would like to associate with the [ancestors](/fromtheoutfit/n
     'ancestorActiveClass' : 'YOUR_ANCESTOR_ACTIVE_CLASS_NAME'
 
 ## class
-A class name which will be added to the outermost [wrapper](#wraptype) of your navigation.
+A class name which will be added to the outermost [wrapper](#wraptype) of your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation).
 
     'class' : 'YOUR_CLASS_NAME'
 
 ## disableActiveClass
-When set to true, no nodes will be given an active class.
+When set to true, no [nodes](/fromtheoutfit/navee/wiki/Terminology#node) will be given an active class.
 
     'disableActiveClass' : true
 
 ## id
-An id which will be added to the outermost [wrapper](#wraptype) of your navigation.
+An id which will be added to the outermost [wrapper](#wraptype) of your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation).
 
     'id' : 'YOUR_ID'
 
 ## ignoreIncludeInNavigation
-Each node has an optional "Include In Navigation" setting within the control panel. This parameter allows you to override the setting from within the node.
+Each [node](/fromtheoutfit/navee/wiki/Terminology#node) has an optional "Include In Navigation" setting within the control panel. This parameter allows you to override the setting from within the [node](/fromtheoutfit/navee/wiki/Terminology#node).
 
     'ignoreIncludeInNavigation' : true
 
 ## maxDepth
-The maximum depth of a navigation from the root node.
+The maximum [depth](/fromtheoutfit/navee/wiki/Terminology#depth) of a [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) from the [root node](/fromtheoutfit/navee/wiki/Terminology#root-node).
 
     'maxDepth' : 3
 
 ## startDepth : integer
-The depth at which to start your navigation.
+The [depth](/fromtheoutfit/navee/wiki/Terminology#depth) at which to start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation).
 
     'startDepth' : 2
 
 ## startWithAncestorOfActive
-Start your navigation with the root node ancestor of the branch in which the active node exists.
+Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) with the [root node](/fromtheoutfit/navee/wiki/Terminology#root-node) [ancestor](/fromtheoutfit/navee/wiki/Terminology#ancestor) of the [branch](/fromtheoutfit/navee/wiki/Terminology#branch) in which the [active node](/fromtheoutfit/navee/wiki/Terminology#active-node) exists.
 
 ### Example
     {% set navConfig = {
@@ -161,7 +161,7 @@ Start your navigation with the root node ancestor of the branch in which the act
         - Item 1.2
 
 ## startWithChildrenOfActive
-Start your navigation with the children of the active node.
+Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) with the [children](/fromtheoutfit/navee/wiki/Terminology#children) of the [active node](/fromtheoutfit/navee/wiki/Terminology#active-node).
 
 ### Example
     {% set navConfig = {
@@ -191,7 +191,7 @@ Start your navigation with the children of the active node.
     - Item 1.1.3
 
 ## startXLevelsAboveActive
-Start your navigation x levels above the active node
+Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) x levels above the [active node](/fromtheoutfit/navee/wiki/Terminology#active-node).
 
 ### Example
     {% set navConfig = {
