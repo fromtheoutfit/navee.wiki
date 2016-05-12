@@ -51,6 +51,11 @@
             <td>0</td>
         </tr>
         <tr>
+            <td>startWithActiveNode</td>
+            <td>boolean</td>
+            <td>false</td>
+        </tr>
+        <tr>
             <td><a href="#startwithancestorofactive">startWithAncestorOfActive</a></td>
             <td>boolean</td>
             <td>false</td>
@@ -61,9 +66,19 @@
             <td>false</td>
         </tr>
         <tr>
+            <td>startWithSiblingsOfActive</td>
+            <td>boolean</td>
+            <td>false</td>
+        </tr>
+        <tr>
             <td><a href="#startxlevelsaboveactive">startXLevelsAboveActive</a></td>
             <td>boolean</td>
             <td>false</td>
+        </tr>
+        <tr>
+            <td>wrapType</td>
+            <td>string</td>
+            <td>ul</td>
         </tr>
     </tbody>
 </table>
