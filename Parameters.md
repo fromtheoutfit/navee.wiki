@@ -25,6 +25,26 @@
             <td>string</td>
             <td>null</td>
         </tr>
+        <tr>
+            <td><a href="#maxdepth">maxDepth</a></td>
+            <td>integer</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <td><a href="#startdepth">startDepth</a></td>
+            <td>integer</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <td><a href="#startwithancestorofactive">startWithAncestorOfActive</a></td>
+            <td>boolean</td>
+            <td>false</td>
+        </tr>
+        <tr>
+            <td><a href="#startxlevelsaboveactive">startXLevelsAboveActive</a></td>
+            <td>boolean</td>
+            <td>false</td>
+        </tr>
     </tbody>
 </table>
 
@@ -53,11 +73,6 @@ The depth at which to start your navigation.
 ## startWithAncestorOfActive
 Start your navigation with the root node ancestor of the branch in which the active node exists.
 
-> **Type**: Boolean
-> **Default**: false
-
-    startWithAncestorOfActive : true
-
 ### Example : startWithAncestorOfActive
     {% set navConfig = {
         'startWithAncestorOfActive' : true,
@@ -65,37 +80,32 @@ Start your navigation with the root node ancestor of the branch in which the act
     {{ craft.navee.nav('mainNavigation', navConfig) }}
 
 ### Full Navigation
-* Item 1
-    * Item 1.1
-        * Item 1.1.1
-        * Item 1.1.2 (**Active Node**)
-            * Item 1.1.2.1
-            * Item 1.1.2.2
-        * Item 1.1.3
-    * Item 1.2
-* Item 2
-    * Item 2.1
-    * Item 2.2
+    - Item 1
+        - Item 1.1
+            - Item 1.1.1
+            - Item 1.1.2 (**Active Node**)
+                - Item 1.1.2.1
+                - Item 1.1.2.2
+            - Item 1.1.3
+        - Item 1.2
+    - Item 2
+        - Item 2.1
+        - Item 2.2
 
 ### Result
-* Item 1
-    * Item 1.1
-        * Item 1.1.1
-        * Item 1.1.2 (**Active Node**)
-            * Item 1.1.2.1
-            * Item 1.1.2.2
-        * Item 1.1.3
-    * Item 1.2
+    - Item 1
+        - Item 1.1
+            - Item 1.1.1
+            - Item 1.1.2 (**Active Node**)
+                - Item 1.1.2.1
+                - Item 1.1.2.2
+            - Item 1.1.3
+        - Item 1.2
 
 ## startXLevelsAboveActive
 Start your navigation x levels above the active node
 
-> **Type**: Integer
-> **Default**: 0
-
-    startXLevelsAboveActive : true
-
-### Example
+### Example : startXLevelsAboveActive
     {% set navConfig = {
         'startXLevelsAboveActive' : 1,
     } %}
