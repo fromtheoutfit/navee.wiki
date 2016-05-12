@@ -26,6 +26,16 @@
             <td>null</td>
         </tr>
         <tr>
+            <td><a href="#disableactiveclass">disableActiveClass</a></td>
+            <td>boolean</td>
+            <td>false</td>
+        </tr>
+        <tr>
+            <td><a href="#id">id</a></td>
+            <td>string</td>
+            <td>null</td>
+        </tr>
+        <tr>
             <td><a href="#maxdepth">maxDepth</a></td>
             <td>integer</td>
             <td>0</td>
@@ -51,29 +61,47 @@
 ## activeClass
 The class name you would like to associate with the active node.
 
+    'activeClass' : 'YOUR_ACTIVE_CLASS'
+
 ## activeClassOnAncestors
 Determines if you'd like to include an active class on the ancestors of the active node.
+
+    'activeClassOnAncestors' : true
 
 ## ancestorActiveClass
 The class name you would like to associate with the ancestors of your active node. Requires [activeClassOnAncestors](#activeclassonancestors) to be true.
 
+    'ancestorActiveClass' : 'YOUR_ANCESTOR_ACTIVE_CLASS_NAME'
+
 ## class
 A class name which will be added to the outermost [wrapper](#wraptype) of your navigation.
+
+    'class' : 'YOUR_CLASS_NAME'
+
+## disableActiveClass
+When set to true, no nodes will be given an active class.
+
+    'disableActiveClass' : true
+
+## id
+An id which will be added to the outermost [wrapper](#wraptype) of your navigation.
+
+    'id' : 'YOUR_ID'
 
 ## maxDepth
 The maximum depth of a navigation from the root node.
 
-    maxDepth : 3
+    'maxDepth' : 3
 
 ## startDepth : integer
 The depth at which to start your navigation.
 
-    startDepth : 2
+    'startDepth' : 2
 
 ## startWithAncestorOfActive
 Start your navigation with the root node ancestor of the branch in which the active node exists.
 
-### Example : startWithAncestorOfActive
+### Example
     {% set navConfig = {
         'startWithAncestorOfActive' : true,
     } %}
@@ -105,7 +133,7 @@ Start your navigation with the root node ancestor of the branch in which the act
 ## startXLevelsAboveActive
 Start your navigation x levels above the active node
 
-### Example : startXLevelsAboveActive
+### Example
     {% set navConfig = {
         'startXLevelsAboveActive' : 1,
     } %}
