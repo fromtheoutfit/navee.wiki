@@ -17,7 +17,7 @@ For example, you might have two nodes leading to the same uri. When a user ends 
 Top level node; a node with a depth of 1.
 
 #####Branch
-All nodes which are descendants of (and including) a root node.
+A subset of nodes from a navigation.
 
 #####Depth
 The level of a node in the navigation. For example a root node has a depth of 1. The children of a root node have a depth of 2, and so on.
