@@ -66,6 +66,11 @@
             <td>false</td>
         </tr>
         <tr>
+            <td>startWithParentsOfActive</td>
+            <td>boolean</td>
+            <td>false</td>
+        </tr>
+        <tr>
             <td>startWithSiblingsOfActive</td>
             <td>boolean</td>
             <td>false</td>
