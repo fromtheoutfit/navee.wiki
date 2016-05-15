@@ -51,7 +51,7 @@
             <td>0</td>
         </tr>
         <tr>
-            <td>startWithActiveNode</td>
+            <td><a href='#startwithactive'>startWithActiveNode</a></td>
             <td>boolean</td>
             <td>false</td>
         </tr>
@@ -132,6 +132,36 @@ The maximum [depth](/fromtheoutfit/navee/wiki/Terminology#depth) of a [navigatio
 The [depth](/fromtheoutfit/navee/wiki/Terminology#depth) at which to start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation).
 
     'startDepth' : 2
+
+## startWithActive
+Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) with the [active node](/fromtheoutfit/navee/wiki/Terminology#active-node).
+
+### Example
+    {% set navConfig = {
+        'startWithActive' : true,
+    } %}
+    {{ craft.navee.nav('mainNavigation', navConfig) }}
+
+### Full Navigation
+    - Item 1
+        - Item 1.1 (ACTIVE NODE)
+            - Item 1.1.1
+            - Item 1.1.2
+                - Item 1.1.2.1
+                - Item 1.1.2.2
+            - Item 1.1.3
+        - Item 1.2
+    - Item 2
+        - Item 2.1
+        - Item 2.2
+
+### Result
+    - Item 1.1 (ACTIVE NODE)
+        - Item 1.1.1
+        - Item 1.1.2
+            - Item 1.1.2.1
+            - Item 1.1.2.2
+        - Item 1.1.3
 
 ## startWithAncestorOfActive
 Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) with the [root node](/fromtheoutfit/navee/wiki/Terminology#root-node) of the [branch](/fromtheoutfit/navee/wiki/Terminology#branch) in which the [active node](/fromtheoutfit/navee/wiki/Terminology#active-node) exists.
