@@ -1,5 +1,9 @@
-* [Home](/fromtheoutfit/navee/wiki)
-* [Terminology](Terminology)
-    * [Basic](Terminology#basic)
-    * [Lineage](Terminology#lineage)
-* [Parameters](Parameters)
+* __[Home](/fromtheoutfit/navee/wiki)__
+* __[Terminology](Terminology)__
+    * __[Basic](Terminology#basic)__
+    * __[Lineage](Terminology#lineage)__
+* __[Tags](Tags)__
+    * __[Simple](Tags#simple)__
+    * __[Custom](Tags#custom)__
+* __[Parameters](Parameters)__
+* __[Variables](Variables)__
