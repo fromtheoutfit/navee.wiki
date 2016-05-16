@@ -105,7 +105,7 @@
             <td>string</td>
         </tr>
         <tr>
-            <td><a href="#title">title</a></td>
+            <td><a href="#text">text</a></td>
             <td>string</td>
         </tr>
         <tr>
@@ -194,12 +194,11 @@ A slugified version of the [title](#title).
 ## target
 The target variable outputs the target attribute associated with each Navee item (for use in an anchor tag).
 
-## title
-The title is the text that will accompany your link. For example:
+## text
+The text that will accompany your link. For example:
 
-    <a href="{{ node.link }}">{{ node.title }}</a>
+    <a href="{{ node.link }}">{{ node.text }}</a>
 
-This should not be confused with the [title attribute](#titleattr)
 
 ## titleAttr
 The titleAttr variable outputs the title attribute associated with each Navee item (for use in an anchor tag).
