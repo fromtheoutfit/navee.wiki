@@ -106,13 +106,13 @@ The class name you would like to associate with the [ancestors](/fromtheoutfit/n
 ## breadcrumbs
 Build breadcrumbs to the [active node](/fromtheoutfit/navee/wiki/Terminology#active-node).
 
-#### Example
+##### Example
     {% set navConfig = {
         'breadcrumbs' : true,
     } %}
     {{ craft.navee.nav('mainNavigation', navConfig) }}
 
-##### Full Navigation
+###### Full Navigation
     - Item 1
         - Item 1.1
             - Item 1.1.1
@@ -125,7 +125,7 @@ Build breadcrumbs to the [active node](/fromtheoutfit/navee/wiki/Terminology#act
         - Item 2.1
         - Item 2.2
 
-##### Result
+###### Result
     - Item 1
     - Item 1.1
     - Item 1.1.2
@@ -164,13 +164,13 @@ The [depth](/fromtheoutfit/navee/wiki/Terminology#depth) at which to start your 
 ## startWithActive
 Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) with the [active node](/fromtheoutfit/navee/wiki/Terminology#active-node).
 
-#### Example
+##### Example
     {% set navConfig = {
         'startWithActive' : true,
     } %}
     {{ craft.navee.nav('mainNavigation', navConfig) }}
 
-### Full Navigation
+###### Full Navigation
     - Item 1
         - Item 1.1 (ACTIVE NODE)
             - Item 1.1.1
@@ -183,7 +183,7 @@ Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) with t
         - Item 2.1
         - Item 2.2
 
-### Result
+###### Result
     - Item 1.1 (ACTIVE NODE)
         - Item 1.1.1
         - Item 1.1.2
@@ -194,13 +194,13 @@ Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) with t
 ## startWithAncestorOfActive
 Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) with the [root node](/fromtheoutfit/navee/wiki/Terminology#root-node) of the [branch](/fromtheoutfit/navee/wiki/Terminology#branch) in which the [active node](/fromtheoutfit/navee/wiki/Terminology#active-node) exists.
 
-#### Example
+##### Example
     {% set navConfig = {
         'startWithAncestorOfActive' : true,
     } %}
     {{ craft.navee.nav('mainNavigation', navConfig) }}
 
-### Full Navigation
+###### Full Navigation
     - Item 1
         - Item 1.1
             - Item 1.1.1
@@ -213,7 +213,7 @@ Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) with t
         - Item 2.1
         - Item 2.2
 
-### Result
+###### Result
     - Item 1
         - Item 1.1
             - Item 1.1.1
@@ -226,13 +226,13 @@ Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) with t
 ## startWithChildrenOfActive
 Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) with the [children](/fromtheoutfit/navee/wiki/Terminology#children) of the [active node](/fromtheoutfit/navee/wiki/Terminology#active-node).
 
-#### Example
+##### Example
     {% set navConfig = {
         'startWithChildrenOfActive' : true,
     } %}
     {{ craft.navee.nav('mainNavigation', navConfig) }}
 
-### Full Navigation
+###### Full Navigation
     - Item 1
         - Item 1.1 (ACTIVE NODE)
             - Item 1.1.1
@@ -245,7 +245,7 @@ Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) with t
         - Item 2.1
         - Item 2.2
 
-### Result
+###### Result
 
     - Item 1.1.1
     - Item 1.1.2
@@ -256,13 +256,13 @@ Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) with t
 ## startWithSiblingsOfActive
 Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) with the [siblings](/fromtheoutfit/navee/wiki/Terminology#siblings) of the [active node](/fromtheoutfit/navee/wiki/Terminology#active-node).
 
-#### Example
+##### Example
     {% set navConfig = {
         'startWithSiblingsOfActive' : true,
     } %}
     {{ craft.navee.nav('mainNavigation', navConfig) }}
 
-### Full Navigation
+###### Full Navigation
     - Item 1
         - Item 1.1 (ACTIVE NODE)
             - Item 1.1.1
@@ -275,7 +275,7 @@ Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) with t
         - Item 2.1
         - Item 2.2
 
-### Result
+###### Result
 
     - Item 1.1 (ACTIVE NODE)
         - Item 1.1.1
@@ -288,13 +288,13 @@ Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) with t
 ## startXLevelsAboveActive
 Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) x levels above the [active node](/fromtheoutfit/navee/wiki/Terminology#active-node).
 
-#### Example
+##### Example
     {% set navConfig = {
         'startXLevelsAboveActive' : 1,
     } %}
     {{ craft.navee.nav('mainNavigation', navConfig) }}
 
-##### Full Navigation
+###### Full Navigation
     - Item 1
         - Item 1.1
             - Item 1.1.1
@@ -307,7 +307,7 @@ Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) x leve
         - Item 2.1
         - Item 2.2
 
-##### Result
+###### Result
     - Item 1.1
         - Item 1.1.1
         - Item 1.1.2 (ACTIVE NODE)
