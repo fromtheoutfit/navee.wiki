@@ -5,13 +5,13 @@ The simple method will hand rolling most the html for you. It assumes you are bu
 
 Your simple navigation can be customized by assing any of the [available parameters](Parameters).
 
-##### Description
+#### Description
 
     craft.navee.nav( string $navigationHandle, array $config)
 
 This tag returns a string containing a fully formatted navigation using nested unordered lists.
 
-##### Parameters
+#### Parameters
 
 ###### navigationHandle
 The handle for the navigation you would like to generate.
@@ -21,7 +21,7 @@ An array of config [parameters](Parameters) to customize the output of your navi
 
 
 
-##### Examples
+#### Examples
 
 ###### VERY simple
 
@@ -49,13 +49,13 @@ Navee makes it easy to completely customize the html created for your navigation
 
 When using the craft.navee.getNav() method, you will have access to [all available variables](Variables).
 
-##### Description
+#### Description
 
     craft.navee.nav( string $navigationHandle, array $config)
 
 This tag returns a string containing a fully formatted navigation using nested unordered lists.
 
-##### Parameters
+#### Parameters
 
 ###### navigationHandle
 The handle for the navigation you would like to generate.
@@ -63,7 +63,7 @@ The handle for the navigation you would like to generate.
 ###### config
 An array of config [parameters](Parameters) to customize the output of your navigation.
 
-##### Examples
+#### Examples
 
 ###### Custom Navigation
     {% set navigation = craft.navee.getNav('mainNavigation') %}
