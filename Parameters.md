@@ -21,6 +21,11 @@
             <td>active</td>
         </tr>
         <tr>
+            <td>breadcrumbs</td>
+            <td>boolean</td>
+            <td>false</td>
+        </tr>
+        <tr>
             <td><a href="#class">class</a></td>
             <td>string</td>
             <td>null</td>
@@ -66,12 +71,7 @@
             <td>false</td>
         </tr>
         <tr>
-            <td>startWithParentsOfActive</td>
-            <td>boolean</td>
-            <td>false</td>
-        </tr>
-        <tr>
-            <td>startWithSiblingsOfActive</td>
+            <td><a href="startwithsiblingsofactive">startWithSiblingsOfActive</a></td>
             <td>boolean</td>
             <td>false</td>
         </tr>
@@ -224,6 +224,38 @@ Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) with t
         - Item 1.1.2.1
         - Item 1.1.2.2
     - Item 1.1.3
+
+## startWithSiblingsOfActive
+Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) with the [siblings](/fromtheoutfit/navee/wiki/Terminology#siblings) of the [active node](/fromtheoutfit/navee/wiki/Terminology#active-node).
+
+### Example
+    {% set navConfig = {
+        'startWithSiblingsOfActive' : true,
+    } %}
+    {{ craft.navee.nav('mainNavigation', navConfig) }}
+
+### Full Navigation
+    - Item 1
+        - Item 1.1 (ACTIVE NODE)
+            - Item 1.1.1
+            - Item 1.1.2
+                - Item 1.1.2.1
+                - Item 1.1.2.2
+            - Item 1.1.3
+        - Item 1.2
+    - Item 2
+        - Item 2.1
+        - Item 2.2
+
+### Result
+
+    - Item 1.1 (ACTIVE NODE)
+        - Item 1.1.1
+        - Item 1.1.2
+            - Item 1.1.2.1
+            - Item 1.1.2.2
+        - Item 1.1.3
+    - Item 1.2
 
 ## startXLevelsAboveActive
 Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) x levels above the [active node](/fromtheoutfit/navee/wiki/Terminology#active-node).
