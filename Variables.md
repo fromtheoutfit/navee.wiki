@@ -9,14 +9,121 @@
             <td>string</td>
         </tr>
         <tr>
+            <td><a href="#active">active</a></td>
+            <td>string</td>
+        </tr>
+        <tr>
             <td><a href="#ancestorActive">ancestorActive</a></td>
             <td>boolean</td>
+        </tr>
+        <tr>
+            <td><a href="#assetid">assetId</a></td>
+            <td>integer</td>
+        </tr>
+        <tr>
+            <td><a href="#categoryid">categoryId</a></td>
+            <td>integer</td>
+        </tr>
+        <tr>
+            <td><a href="#class">Class</a></td>
+            <td>string</td>
+        </tr>
+        <tr>
+            <td><a href="#datecreated">dateCreated</a></td>
+            <td>Craft\DateTime</td>
+        </tr>
+        <tr>
+            <td><a href="#dateupdated">dateUpdated</a></td>
+            <td>Craft\DateTime</td>
+        </tr>
+        <tr>
+            <td><a href="#descendantactive">descendantActive</a></td>
+            <td>boolean</td>
+        </tr>
+        <tr>
+            <td><a href="#entryid">entryId</a></td>
+            <td>integer</td>
+        </tr>
+        <tr>
+            <td><a href="#id">id</a></td>
+            <td>integer</td>
+        </tr>
+        <tr>
+            <td><a href="#idattr">idAttr</a></td>
+            <td>string</td>
+        </tr>
+        <tr>
+            <td><a href="#includeinnavigation">includeInNavigation</a></td>
+            <td>boolean</td>
+        </tr>
+        <tr>
+            <td><a href="#lft">lft</a></td>
+            <td>integer</td>
+        </tr>
+        <tr>
+            <td><a href="#link">link</a></td>
+            <td>string</td>
+        </tr>
+        <tr>
+            <td><a href="#linktype">linkType</a></td>
+            <td>string</td>
+        </tr>
+        <tr>
+            <td><a href="#level">level</a></td>
+            <td>integer</td>
+        </tr>
+        <tr>
+            <td><a href="#name">name</a></td>
+            <td>string</td>
+        </tr>
+        <tr>
+            <td><a href="#navigationid">navigationId</a></td>
+            <td>integer</td>
+        </tr>
+        <tr>
+            <td><a href="#passive">passive</a></td>
+            <td>boolean</td>
+        </tr>
+        <tr>
+            <td><a href="#rel">rel</a></td>
+            <td>string</td>
+        </tr>
+        <tr>
+            <td><a href="#rgt">rgt</a></td>
+            <td>integer</td>
+        </tr>
+        <tr>
+            <td><a href="#siblingactive">siblingActive</a></td>
+            <td>boolean</td>
+        </tr>
+        <tr>
+            <td><a href="#slug">slug</a></td>
+            <td>string</td>
+        </tr>
+        <tr>
+            <td><a href="#target">target</a></td>
+            <td>string</td>
+        </tr>
+        <tr>
+            <td><a href="#title">title</a></td>
+            <td>string</td>
+        </tr>
+        <tr>
+            <td><a href="#titleAttr">titleAttr</a></td>
+            <td>string</td>
+        </tr>
+        <tr>
+            <td><a href="#usergroups">userGroups</a></td>
+            <td>array</td>
         </tr>
     </tbody>
 </table>
 
 ## accessKey
 The accesskey variable outputs any access key you have associated with a Navee node.
+
+## active
+A boolean determining if the current node is the [active node](Terminology#active-node).
 
 ## ancestorActive
 A boolean determining if the [active node](Terminology#active-node) is an [ancestor](Terminology#ancestors) of the current node.
