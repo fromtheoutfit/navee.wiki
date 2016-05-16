@@ -89,22 +89,22 @@
 </table>
 
 ## activeClass
-The class name you would like to associate with the [active node](/fromtheoutfit/navee/wiki/Terminology#active-node).
+The class name you would like to associate with the [active node](Terminology#active-node).
 
     'activeClass' : 'YOUR_ACTIVE_CLASS'
 
 ## activeClassOnAncestors
-Determines if you'd like to include an active class on the [ancestors](/fromtheoutfit/navee/wiki/Terminology#ancestors) of the [active node](/fromtheoutfit/navee/wiki/Terminology#active-node).
+Determines if you'd like to include an active class on the [ancestors](Terminology#ancestors) of the [active node](Terminology#active-node).
 
     'activeClassOnAncestors' : true
 
 ## ancestorActiveClass
-The class name you would like to associate with the [ancestors](/fromtheoutfit/navee/wiki/Terminology#ancestors) of your [active node](/fromtheoutfit/navee/wiki/Terminology#active-node). Requires [activeClassOnAncestors](#activeclassonancestors) to be true.
+The class name you would like to associate with the [ancestors](Terminology#ancestors) of your [active node](Terminology#active-node). Requires [activeClassOnAncestors](#activeclassonancestors) to be true.
 
     'ancestorActiveClass' : 'YOUR_ANCESTOR_ACTIVE_CLASS_NAME'
 
 ## breadcrumbs
-Build breadcrumbs to the [active node](/fromtheoutfit/navee/wiki/Terminology#active-node).
+Build breadcrumbs to the [active node](Terminology#active-node).
 
 ##### Example
     {% set navConfig = {
@@ -132,37 +132,37 @@ Build breadcrumbs to the [active node](/fromtheoutfit/navee/wiki/Terminology#act
     - Item 1.1.2.2 (ACTIVE NODE)
 
 ## class
-A class name which will be added to the outermost [wrapper](#wraptype) of your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation).
+A class name which will be added to the outermost [wrapper](#wraptype) of your [navigation](Terminology#navigation).
 
     'class' : 'YOUR_CLASS_NAME'
 
 ## disableActiveClass
-When set to true, no [nodes](/fromtheoutfit/navee/wiki/Terminology#node) will be given an active class.
+When set to true, no [nodes](Terminology#node) will be given an active class.
 
     'disableActiveClass' : true
 
 ## id
-An id which will be added to the outermost [wrapper](#wraptype) of your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation).
+An id which will be added to the outermost [wrapper](#wraptype) of your [navigation](Terminology#navigation).
 
     'id' : 'YOUR_ID'
 
 ## ignoreIncludeInNavigation
-Each [node](/fromtheoutfit/navee/wiki/Terminology#node) has an optional "Include In Navigation" setting within the control panel. This parameter allows you to override the setting from within the [node](/fromtheoutfit/navee/wiki/Terminology#node).
+Each [node](Terminology#node) has an optional "Include In Navigation" setting within the control panel. This parameter allows you to override the setting from within the [node](Terminology#node).
 
     'ignoreIncludeInNavigation' : true
 
 ## maxDepth
-The maximum [depth](/fromtheoutfit/navee/wiki/Terminology#depth) of a [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) from the [root node](/fromtheoutfit/navee/wiki/Terminology#root-node).
+The maximum [depth](Terminology#depth) of a [navigation](Terminology#navigation) from the [root node](Terminology#root-node).
 
     'maxDepth' : 3
 
 ## startDepth : integer
-The [depth](/fromtheoutfit/navee/wiki/Terminology#depth) at which to start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation).
+The [depth](Terminology#depth) at which to start your [navigation](Terminology#navigation).
 
     'startDepth' : 2
 
 ## startWithActive
-Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) with the [active node](/fromtheoutfit/navee/wiki/Terminology#active-node).
+Start your [navigation](Terminology#navigation) with the [active node](Terminology#active-node).
 
 ##### Example
     {% set navConfig = {
@@ -192,7 +192,7 @@ Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) with t
         - Item 1.1.3
 
 ## startWithAncestorOfActive
-Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) with the [root node](/fromtheoutfit/navee/wiki/Terminology#root-node) of the [branch](/fromtheoutfit/navee/wiki/Terminology#branch) in which the [active node](/fromtheoutfit/navee/wiki/Terminology#active-node) exists.
+Start your [navigation](Terminology#navigation) with the [root node](Terminology#root-node) of the [branch](Terminology#branch) in which the [active node](Terminology#active-node) exists.
 
 ##### Example
     {% set navConfig = {
@@ -224,7 +224,7 @@ Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) with t
         - Item 1.2
 
 ## startWithChildrenOfActive
-Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) with the [children](/fromtheoutfit/navee/wiki/Terminology#children) of the [active node](/fromtheoutfit/navee/wiki/Terminology#active-node).
+Start your [navigation](Terminology#navigation) with the [children](Terminology#children) of the [active node](Terminology#active-node).
 
 ##### Example
     {% set navConfig = {
@@ -254,7 +254,7 @@ Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) with t
     - Item 1.1.3
 
 ## startWithSiblingsOfActive
-Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) with the [siblings](/fromtheoutfit/navee/wiki/Terminology#siblings) of the [active node](/fromtheoutfit/navee/wiki/Terminology#active-node).
+Start your [navigation](Terminology#navigation) with the [siblings](Terminology#siblings) of the [active node](Terminology#active-node).
 
 ##### Example
     {% set navConfig = {
@@ -286,7 +286,7 @@ Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) with t
     - Item 1.2
 
 ## startXLevelsAboveActive
-Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) x levels above the [active node](/fromtheoutfit/navee/wiki/Terminology#active-node).
+Start your [navigation](Terminology#navigation) x levels above the [active node](Terminology#active-node).
 
 ##### Example
     {% set navConfig = {
