@@ -3,7 +3,7 @@
     * __[Basic](Terminology#basic)__
     * __[Lineage](Terminology#lineage)__
 * __[Tags](Tags)__
-    * __[Simple](Tags#simple)__
-    * __[Custom](Tags#custom)__
+    * __[Simple](Tags#simple---craftnaveenav)__
+    * __[Custom](Tags#custom---craftnaveegetnav)__
 * __[Parameters](Parameters)__
 * __[Variables](Variables)__

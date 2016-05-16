@@ -1,6 +1,6 @@
 <table style="width: 100%">
     <thead>
-        <th>General Parameters</th>
+        <th>Name</th>
         <th>Type</th>
         <th>Default</th>
     </thead>
