@@ -81,7 +81,7 @@
             <td>false</td>
         </tr>
         <tr>
-            <td>wrapType</td>
+            <td><a href="#wraptype">wrapType</a></td>
             <td>string</td>
             <td>ul</td>
         </tr>
@@ -255,3 +255,8 @@ Start your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation) x leve
             - Item 1.1.2.2
         - Item 1.1.3
     - Item 1.2
+
+## wrapType : string
+When using craft.navee.nav() by default your nodes will be presented in an unordered list. If you'd like to override this with something like an ordered list, you can pass the wrapType parameter.
+
+    'wrapType' : 'ol'
