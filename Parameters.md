@@ -21,7 +21,7 @@
             <td>active</td>
         </tr>
         <tr>
-            <td>breadcrumbs</td>
+            <td><a href='breadcrumbs'>breadcrumbs</a></td>
             <td>boolean</td>
             <td>false</td>
         </tr>
@@ -102,6 +102,34 @@ Determines if you'd like to include an active class on the [ancestors](/fromtheo
 The class name you would like to associate with the [ancestors](/fromtheoutfit/navee/wiki/Terminology#ancestors) of your [active node](/fromtheoutfit/navee/wiki/Terminology#active-node). Requires [activeClassOnAncestors](#activeclassonancestors) to be true.
 
     'ancestorActiveClass' : 'YOUR_ANCESTOR_ACTIVE_CLASS_NAME'
+
+## breadcrumbs
+Build breadcrumbs to the [active node](/fromtheoutfit/navee/wiki/Terminology#active-node).
+
+### Example
+    {% set navConfig = {
+        'breadcrumbs' : true,
+    } %}
+    {{ craft.navee.nav('mainNavigation', navConfig) }}
+
+#### Full Navigation
+    - Item 1
+        - Item 1.1
+            - Item 1.1.1
+            - Item 1.1.2
+                - Item 1.1.2.1
+                - Item 1.1.2.2 (ACTIVE NODE)
+            - Item 1.1.3
+        - Item 1.2
+    - Item 2
+        - Item 2.1
+        - Item 2.2
+
+#### Result
+    - Item 1
+    - Item 1.1
+    - Item 1.1.2
+    - Item 1.1.2.2 (ACTIVE NODE)
 
 ## class
 A class name which will be added to the outermost [wrapper](#wraptype) of your [navigation](/fromtheoutfit/navee/wiki/Terminology#navigation).
