@@ -166,7 +166,7 @@ Skip any nodes linked to entries which are disabled.
 
     'skipDisabledEntries' : true
 
-## startDepth : integer
+## startDepth
 The [depth](Terminology#depth) at which to start your [navigation](Terminology#navigation).
 
     'startDepth' : 2
@@ -214,7 +214,7 @@ Start your [navigation](Terminology#navigation) with the [root node](Terminology
     - Item 1
         - Item 1.1
             - Item 1.1.1
-            - Item 1.1.2 (**Active Node**)
+            - Item 1.1.2 (ACTIVE NODE)
                 - Item 1.1.2.1
                 - Item 1.1.2.2
             - Item 1.1.3
@@ -227,7 +227,7 @@ Start your [navigation](Terminology#navigation) with the [root node](Terminology
     - Item 1
         - Item 1.1
             - Item 1.1.1
-            - Item 1.1.2 (**Active Node**)
+            - Item 1.1.2 (ACTIVE NODE)
                 - Item 1.1.2.1
                 - Item 1.1.2.2
             - Item 1.1.3
@@ -326,7 +326,7 @@ Start your [navigation](Terminology#navigation) x levels above the [active node]
         - Item 1.1.3
     - Item 1.2
 
-## wrapType : string
+## wrapType
 When using craft.navee.nav() by default your nodes will be presented in an unordered list. If you'd like to override this with something like an ordered list, you can pass the wrapType parameter.
 
     'wrapType' : 'ol'
