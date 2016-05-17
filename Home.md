@@ -1,1 +1,49 @@
-Welcome to the navee wiki!
+# Navee for CraftCMS
+Navigation module for Craft CMS
+
+![Navee for craft control panel](https://fromtheoutfit.com/lib/media/add-ons/navee/navee-for-craft-cp.gif)
+
+## Features
+* Flexible navigations made up of assets, categories, custom urls and entries (singles, channels and structures).
+* Output a simple nested unordered list or create custom html for your navigation.
+* Custom field groups per navigation.
+* Limit node visibility to specific User Groups.
+* Dynamic navigation based on current active node.
+* Easily create breadcrumbs.
+
+## Tags
+Outputting simple nested unordered lists can be as simple as:
+
+    {{ craft.navee.nav('mainNavigation') }}
+
+Or you can roll your own HTML:
+
+    {% set navConfig = {
+            'startwithActive' : true,
+            'maxDepth' : 2,
+            'activeClassOnAncestors' : true,
+            'ancestorActiveClass' : 'activeAncestor',
+        } %}
+
+    {% set navigation = craft.navee.getNav('mainNavigation', navConfig) %}
+
+    <ul>
+        {% nav node in navigation %}
+            <li{% if node.class %} class="{{ node.class }}"{% endif %}>
+                <a href="{{ node.link }}">{{ node.title }}</a>
+                {% ifchildren %}
+                    <ul>{% children %}</ul>
+                {% endifchildren %}
+            </li>
+        {% endnav %}
+    </ul>
+
+Read more about your [tag options](Tags).
+
+## Configuring Your Navigation
+Navee comes with lots of great options for configuring your navigation. Read about all [parameters](Parameters).
+
+
+
+
+
