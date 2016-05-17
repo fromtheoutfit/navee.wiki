@@ -21,7 +21,7 @@
             <td>active</td>
         </tr>
         <tr>
-            <td><a href='breadcrumbs'>breadcrumbs</a></td>
+            <td><a href='#breadcrumbs'>breadcrumbs</a></td>
             <td>boolean</td>
             <td>false</td>
         </tr>
