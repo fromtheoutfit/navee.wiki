@@ -51,6 +51,11 @@
             <td>0</td>
         </tr>
         <tr>
+            <td><a href="#skipdisabledentries">skipDisabledEntries</a></td>
+            <td>boolean</td>
+            <td>false</td>
+        </tr>
+        <tr>
             <td><a href="#startdepth">startDepth</a></td>
             <td>integer</td>
             <td>0</td>
@@ -155,6 +160,11 @@ Each [node](Terminology#node) has an optional "Include In Navigation" setting wi
 The maximum [depth](Terminology#depth) of a [navigation](Terminology#navigation) from the [root node](Terminology#root-node).
 
     'maxDepth' : 3
+
+## skipDisabledEntries
+Skip any nodes linked to entries which are disabled.
+
+    'skipDisabledEntries' : true
 
 ## startDepth : integer
 The [depth](Terminology#depth) at which to start your [navigation](Terminology#navigation).
