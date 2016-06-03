@@ -9,7 +9,7 @@
 ##Creating your first navigation
 
 1. Click on the new Navee section in the CMS.
-![Navee for craft control panel](https://fromtheoutfit.com/lib/media/add-ons/navee/createnav.png)
+![Navee for craft control panel](https://fromtheoutfit.com/lib/media/add-ons/navee/wiki/createnav.png)
 2. Enter a Name and a Handle for your navigation. Click Save. You can ignore the field layout section for now. Information on leveraging these fields in your navigation can be found [here](https://fromtheoutfit.com/updates/custom-fields-and-navee-for-craft).
 3. Click the Navigations tab. Your new navigation should already be selected. 
 4. Use the New Node button to add nodes to your navigation. 
