@@ -14,4 +14,4 @@
 4. Use the New Node button to add nodes to your navigation. 
  The New Node screen allows you to link to an entry or add a custom Uri. There are a number of attribute options available by default. If you need more, add custom fields in the navigation edit screen from step 2.
  You can use the Parent Node selector on the right to nest nodes or drag and drop them in the Navigations tab at any time.
-5. In your template, use a navee tag to render your navigation like so: {{ craft.navee.nav('navHandleHere') }}. This is the most simple implementation. The Tags section of this wiki explores the many available options.
+5. In your template, use a navee tag to render your navigation like so: {{ craft.navee.nav('navHandleHere') }}. This is the most simple implementation. The [Tags](Tags) section of this wiki explores the many available options.

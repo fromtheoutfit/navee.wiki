@@ -3,7 +3,7 @@ There are two ways to build you navigation with Navee. The [simple](#simple) met
 ## Simple - craft.navee.nav()
 The simple method will hand rolling most the html for you. It assumes you are building your navigation using nested unordered lists and will apply active classes for you as necessary.
 
-Your simple navigation can be customized by assing any of the [available parameters](Parameters).
+Your simple navigation can be customized by passing any of the [available parameters](Parameters).
 
 #### Description
 
