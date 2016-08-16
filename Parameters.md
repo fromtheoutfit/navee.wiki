@@ -61,7 +61,7 @@
             <td>0</td>
         </tr>
         <tr>
-            <td><a href='#startwithactive'>startWithActiveNode</a></td>
+            <td><a href='#startwithactive'>startWithActive</a></td>
             <td>boolean</td>
             <td>false</td>
         </tr>
