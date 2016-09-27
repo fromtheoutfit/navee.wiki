@@ -1,4 +1,5 @@
 * __[Home](/fromtheoutfit/navee/wiki)__
+* __[Installation and Usage](Installation)__
 * __[Terminology](Terminology)__
     * __[Basic](Terminology#basic)__
     * __[Lineage](Terminology#lineage)__
