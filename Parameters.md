@@ -51,6 +51,11 @@
             <td>0</td>
         </tr>
         <tr>
+            <td><a href="#reverseNodes">reverseNodes</a></td>
+            <td>boolean</td>
+            <td>false</td>
+        </tr>
+        <tr>
             <td><a href="#skipdisabledentries">skipDisabledEntries</a></td>
             <td>boolean</td>
             <td>false</td>
@@ -74,6 +79,16 @@
             <td><a href="#startwithchildrenofactive">startWithChildrenOfActive</a></td>
             <td>boolean</td>
             <td>false</td>
+        </tr>
+        <tr>
+            <td><a href="#startwithchildrenofnodeid">startWithChildrenOfNodeId</a></td>
+            <td>integer</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <td><a href="#startwithnodeid">startWithNodeId</a></td>
+            <td>integer</td>
+            <td>0</td>
         </tr>
         <tr>
             <td><a href="startwithsiblingsofactive">startWithSiblingsOfActive</a></td>
@@ -160,6 +175,11 @@ Each [node](Terminology#node) has an optional "Include In Navigation" setting wi
 The maximum [depth](Terminology#depth) of a [navigation](Terminology#navigation) from the [root node](Terminology#root-node).
 
     'maxDepth' : 3
+
+## reverseNodes
+Reverse the order of all nodes in a tree.
+
+    'reverseNodes' : true
 
 ## skipDisabledEntries
 Skip any nodes linked to entries which are disabled.
@@ -262,6 +282,24 @@ Start your [navigation](Terminology#navigation) with the [children](Terminology#
         - Item 1.1.2.1
         - Item 1.1.2.2
     - Item 1.1.3
+
+## startWithChildrenOfNodeId
+Start your [navigation](Terminology#navigation) with the [children](Terminology#children) of the node id passed.
+
+##### Example
+    {% set navConfig = {
+        'startWithChildrenOfNodeId' : 99,
+    } %}
+    {{ craft.navee.nav('mainNavigation', navConfig) }}
+
+## startWithNodeId
+Start your [navigation](Terminology#navigation) with the node id passed.
+
+##### Example
+    {% set navConfig = {
+        'startWithNodeId' : 99,
+    } %}
+    {{ craft.navee.nav('mainNavigation', navConfig) }}
 
 ## startWithSiblingsOfActive
 Start your [navigation](Terminology#navigation) with the [siblings](Terminology#siblings) of the [active node](Terminology#active-node).
