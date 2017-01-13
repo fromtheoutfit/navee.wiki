@@ -45,6 +45,10 @@
             <td>integer</td>
         </tr>
         <tr>
+            <td><a href="#haschildren">hasChildren</a></td>
+            <td>boolean</td>
+        </tr>
+        <tr>
             <td><a href="#id">id</a></td>
             <td>integer</td>
         </tr>
@@ -148,6 +152,9 @@ A boolean determining if the [active node](Terminology#active-node) is a [descen
 
 ## entryId
 If your node is using the Entry [link type](#link-type) this will contain the id of your selected entry.
+
+## hasChildren
+Boolean which returns if a node has child nodes. This variable takes into consideration the state of the tree after all parameters have been passed.
 
 ## id
 The id of your node Element. This should not be confused with the [idAttr](#idAttr) below.
