@@ -25,7 +25,7 @@
             <td>integer</td>
         </tr>
         <tr>
-            <td><a href="#class">Class</a></td>
+            <td><a href="#class">class</a></td>
             <td>string</td>
         </tr>
         <tr>
